@@ -1,0 +1,3 @@
+`packages/errors` — a real class hierarchy (`abstract class DirectusError extends Error`), deliberately redesigned away from the real source's factory-function-plus-central-enum-plus-separate-type-map pattern: each error owns its own code/status/message in one file, with no central registry that has to stay in sync. `isDirectusError` uses real `instanceof` instead of the source's string duck-typing.
+
+Two errors so far: `ForbiddenError` and `InvalidCredentialsError` (deliberately has no `reason` extension — revealing whether the email or the password was wrong would let an attacker enumerate valid accounts). See [`todo.md`](https://github.com/Terrence721/directus-main/blob/main/todo.md) for the full commit-by-commit log.
