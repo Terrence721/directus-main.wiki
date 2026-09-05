@@ -5,8 +5,14 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 ## Packages
 
 - [Stores](./Stores) — Pinia-based Vue stores: session, current user, server info, app-shell state
+- [Constants](./Constants) — shared constant values with real consumers, grown just-in-time
+- [Errors](./Errors) — a real `DirectusError` class hierarchy
+
+## App
+
+- [App](./App) — the real, deployed Vue app: routing, auth, styling, live at [terrence721.github.io/directus-main/app](https://terrence721.github.io/directus-main/app/)
 
 ## Elsewhere
 
 - [GitHub Project board](https://github.com/users/Terrence721/projects/6)
-- [Issue #6: Add packages/stores](https://github.com/Terrence721/directus-main/issues/6)
+- [Issues](https://github.com/Terrence721/directus-main/issues)
