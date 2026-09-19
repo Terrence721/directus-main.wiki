@@ -1,0 +1,3 @@
+`packages/system-data` — the full real `types.ts` type surface: `Filter`/`LogicalFilter`/`FieldFilter`/`FieldFilterOperator`/`FieldValidationOperator` (the recursive filter-query shape), `Permission`/`DataPermission`, `Translation` (a shared base the real source never extracted, even though its own `FieldTranslations` is a strict subset of `CollectionTranslations`), `CollectionMeta`/`FieldMeta`, and `RelationMeta`. 30 tests, all type-only (`expectTypeOf`) — checked only by `yarn typecheck`, since `vitest run` treats these assertions as inert no-ops at runtime. Zero runtime statements by design.
+
+See [`todo.md`](https://github.com/Terrence721/directus-main/blob/main/todo.md) for the full commit-by-commit log.

@@ -7,6 +7,8 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 - [Stores](./Stores) — Pinia-based Vue stores: session, current user, server info, app-shell state
 - [Constants](./Constants) — shared constant values with real consumers, grown just-in-time
 - [Errors](./Errors) — a real `DirectusError` class hierarchy
+- [System Data](./SystemData) — the real `types.ts` type surface: filters, permissions, collection/field/relation metadata
+- [Utils](./Utils) — a real, 61-function package, started (`toBoolean`, `toArray`)
 
 ## App
 
